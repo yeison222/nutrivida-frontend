@@ -1,0 +1,7 @@
+// Datos de los nutricionistas para la ficha profesional (el login se valida en el backend con JWT)
+export const nutricionistas = [
+  { id_nutricionista: 1, nombre: 'Dra. María Paz Fernández', titulo: 'Nutricionista Clínica', especialidad: 'Control de Enfermedades Metabólicas', email: 'm.fernandez@nutrivida.cl', telefono: '+56 45 2 987654', dias_atencion: ['Lunes', 'Miércoles', 'Viernes'], bloques_disponibles: ['09:00', '10:00', '11:00', '15:00', '16:00'] },
+  { id_nutricionista: 2, nombre: 'Nut. Carlos Muñoz', titulo: 'Nutricionista Deportivo', especialidad: 'Nutrición Deportiva y Recomposición Corporal', email: 'c.munoz@nutrivida.cl', telefono: '+56 45 2 987655', dias_atencion: ['Lunes', 'Martes', 'Jueves'], bloques_disponibles: ['09:00', '10:00', '11:00', '16:00', '17:00'] },
+  { id_nutricionista: 3, nombre: 'Nut. Andrea Riquelme', titulo: 'Nutricionista y Dietista', especialidad: 'Pérdida de Peso y Composición Corporal', email: 'a.riquelme@nutrivida.cl', telefono: '+56 45 2 987656', dias_atencion: ['Martes', 'Miércoles', 'Jueves'], bloques_disponibles: ['10:00', '11:00', '15:00', '16:00', '17:00'] },
+  { id_nutricionista: 4, nombre: 'Nut. Sofía Toledo', titulo: 'Nutricionista Integrativa', especialidad: 'Alimentación Vegetariana / Vegana', email: 's.toledo@nutrivida.cl', telefono: '+56 45 2 987657', dias_atencion: ['Miércoles', 'Jueves', 'Viernes'], bloques_disponibles: ['09:00', '10:00', '15:00', '16:00'] }
+];
